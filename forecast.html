@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demand Forecast - 7-Eleven Smart Inventory</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="app-container">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-dots">
+          <span class="dot-green"></span>
+          <span class="dot-red"></span>
+          <span class="dot-orange"></span>
+        </div>
+        7-Eleven Insights
+      </div>
+      
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="dashboard.html"><i data-lucide="layout-dashboard"></i> Dashboard</a></li>
+        <li class="nav-item"><a href="inventory.html"><i data-lucide="package"></i> Inventory</a></li>
+        <li class="nav-item"><a href="forecast.html" class="active"><i data-lucide="trending-up"></i> Demand Forecast</a></li>
+        <li class="nav-item"><a href="reorder.html"><i data-lucide="shopping-cart"></i> Restocking</a></li>
+        <li class="nav-item"><a href="reports.html"><i data-lucide="bar-chart-2"></i> Reports</a></li>
+        <li class="nav-item" style="margin-top: auto;"><a href="support.html"><i data-lucide="help-circle"></i> Help & Support</a></li>
+        <li class="nav-item"><a href="index.html"><i data-lucide="log-out"></i> Logout</a></li>
+      </ul>
+    </aside>
+    
+    <main class="main-content">
+      <div class="topbar">
+        <div>
+          <h1 class="page-title">Demand Forecast</h1>
+          <p style="color: var(--text-secondary);">AI-driven predictions based on weather, trends, and events.</p>
+        </div>
+      </div>
+      
+      <div class="grid-3" style="margin-bottom: 2rem;">
+        <div class="card" style="grid-column: span 2;">
+          <h2 style="font-size: 1.25rem; margin-bottom: 1rem;">Sales Prediction (Next 7 Days)</h2>
+          <div style="height: 250px; background: rgba(255,255,255,0.02); border: 1px dashed var(--border-color); display: flex; align-items: center; justify-content: center; border-radius: 8px;">
+            <p style="color: var(--text-secondary);">[ Chart Visualization Placeholder ]<br>Trending: +14% Expected Traffic</p>
+          </div>
+        </div>
+        
+        <div class="card">
+          <h2 style="font-size: 1.25rem; margin-bottom: 1rem;">Forecast Drivers</h2>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 1rem;">
+            <li style="display: flex; gap: 1rem; align-items: start;">
+              <div style="padding: 0.5rem; background: rgba(243, 112, 33, 0.2); color: var(--primary-orange); border-radius: 8px;">
+                <i data-lucide="sun"></i>
+              </div>
+              <div>
+                <h4 style="font-size: 0.875rem;">Weather Spike</h4>
+                <p style="font-size: 0.75rem; color: var(--text-secondary);">Temperatures hitting 90°F+ this weekend. Slurpee & cold beverage demand expected to jump 40%.</p>
+              </div>
+            </li>
+            <li style="display: flex; gap: 1rem; align-items: start;">
+              <div style="padding: 0.5rem; background: rgba(0, 121, 83, 0.2); color: var(--primary-green); border-radius: 8px;">
+                <i data-lucide="calendar"></i>
+              </div>
+              <div>
+                <h4 style="font-size: 0.875rem;">Local Event</h4>
+                <p style="font-size: 0.75rem; color: var(--text-secondary);">Concert at nearby stadium on Friday night. Surge in grab-and-go snacks predicted at 11 PM.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 style="margin-bottom: 1.5rem; font-size: 1.25rem;">Recommended Preparations</h2>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Category Focus</th>
+              <th>Predicted Shift</th>
+              <th>Action Needed</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cold Beverages</td>
+              <td>+40% Volume</td>
+              <td>Increase cooler stocking frequency to 2x/shift</td>
+            </tr>
+            <tr>
+              <td>Ice Bags</td>
+              <td>+120% Volume</td>
+              <td>Request emergency direct-store delivery (DSD) by Friday</td>
+            </tr>
+            <tr>
+              <td>Hot Coffee</td>
+              <td>-15% Volume</td>
+              <td>Reduce brew frequency during afternoon shifts</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      
+    </main>
+  </div>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

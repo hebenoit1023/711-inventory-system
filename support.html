@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help & Support - 7-Eleven Smart Inventory</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="app-container">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-dots">
+          <span class="dot-green"></span>
+          <span class="dot-red"></span>
+          <span class="dot-orange"></span>
+        </div>
+        7-Eleven Insights
+      </div>
+      
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="dashboard.html"><i data-lucide="layout-dashboard"></i> Dashboard</a></li>
+        <li class="nav-item"><a href="inventory.html"><i data-lucide="package"></i> Inventory</a></li>
+        <li class="nav-item"><a href="forecast.html"><i data-lucide="trending-up"></i> Demand Forecast</a></li>
+        <li class="nav-item"><a href="reorder.html"><i data-lucide="shopping-cart"></i> Restocking</a></li>
+        <li class="nav-item"><a href="reports.html"><i data-lucide="bar-chart-2"></i> Reports</a></li>
+        <li class="nav-item" style="margin-top: auto;"><a href="support.html" class="active"><i data-lucide="help-circle"></i> Help & Support</a></li>
+        <li class="nav-item"><a href="index.html"><i data-lucide="log-out"></i> Logout</a></li>
+      </ul>
+    </aside>
+    
+    <main class="main-content">
+      <div class="topbar">
+        <div>
+          <h1 class="page-title">Help & Support</h1>
+          <p style="color: var(--text-secondary);">Find answers, guides, and contact technical support.</p>
+        </div>
+      </div>
+      
+      <div class="grid-3">
+        <div class="card" style="grid-column: span 2;">
+          <div style="margin-bottom: 2rem;">
+            <h2 style="font-size: 1.25rem; margin-bottom: 1rem;">Frequently Asked Questions</h2>
+            
+            <details style="margin-bottom: 1rem; background: var(--bg-dark); padding: 1rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <summary style="font-weight: 500; cursor: pointer;">How is the demand forecast calculated?</summary>
+              <p style="margin-top: 0.75rem; color: var(--text-secondary); font-size: 0.875rem;">
+                The forecast uses historical sales data from your specific store, combined with local weather, upcoming events (within a 5-mile radius), and systemic trends mapped against similar 7-Eleven locations.
+              </p>
+            </details>
+            
+            <details style="margin-bottom: 1rem; background: var(--bg-dark); padding: 1rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <summary style="font-weight: 500; cursor: pointer;">Can I modify an auto-approved restock order?</summary>
+              <p style="margin-top: 0.75rem; color: var(--text-secondary); font-size: 0.875rem;">
+                Yes, you have up to 4 hours before the daily cutoff (12:00 PM local time) to modify any suggestions before they are finalized and transmitted to the warehouse.
+              </p>
+            </details>
+
+            <details style="margin-bottom: 1rem; background: var(--bg-dark); padding: 1rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <summary style="font-weight: 500; cursor: pointer;">What should I do if my scanner is not updating the inventory?</summary>
+              <p style="margin-top: 0.75rem; color: var(--text-secondary); font-size: 0.875rem;">
+                Please ensure the scanner is docked and connected to the store's primary WiFi network. If the problem persists, try power-cycling the device. For further issues, contact IT below.
+              </p>
+            </details>
+          </div>
+          
+          <div>
+            <h2 style="font-size: 1.25rem; margin-bottom: 1rem;">User Guides</h2>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem;">
+              <li><a href="#" style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="file-text" style="width: 16px;"></i> Onboarding Guide</a></li>
+              <li><a href="#" style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="file-text" style="width: 16px;"></i> Advanced Analytics Training</a></li>
+              <li><a href="#" style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="file-video" style="width: 16px;"></i> Video: Managing Waste</a></li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="card" style="align-self: start;">
+          <h2 style="font-size: 1.25rem; margin-bottom: 1.5rem; text-align: center;">Need Immediate Help?</h2>
+          
+          <div style="background: rgba(0, 121, 83, 0.1); border: 1px solid rgba(0, 121, 83, 0.3); padding: 1rem; border-radius: 8px; text-align: center; margin-bottom: 1rem;">
+            <i data-lucide="phone-call" style="color: var(--primary-green); margin-bottom: 0.5rem;"></i>
+            <h3 style="font-size: 1rem; margin-bottom: 0.25rem;">IT Support Hotline</h3>
+            <p style="font-size: 1.25rem; font-weight: 700; color: var(--primary-green);">1-800-255-0711</p>
+            <p style="font-size: 0.75rem; color: var(--text-secondary); margin-top: 0.25rem;">Available 24/7</p>
+          </div>
+          
+          <button class="btn btn-secondary" style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+            <i data-lucide="mail" style="width: 16px;"></i> Submit a Ticket
+          </button>
+        </div>
+      </div>
+      
+    </main>
+  </div>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

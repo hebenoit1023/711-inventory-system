@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reorder - 7-Eleven Smart Inventory</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="app-container">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-dots">
+          <span class="dot-green"></span>
+          <span class="dot-red"></span>
+          <span class="dot-orange"></span>
+        </div>
+        7-Eleven Insights
+      </div>
+      
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="dashboard.html"><i data-lucide="layout-dashboard"></i> Dashboard</a></li>
+        <li class="nav-item"><a href="inventory.html"><i data-lucide="package"></i> Inventory</a></li>
+        <li class="nav-item"><a href="forecast.html"><i data-lucide="trending-up"></i> Demand Forecast</a></li>
+        <li class="nav-item"><a href="reorder.html" class="active"><i data-lucide="shopping-cart"></i> Restocking</a></li>
+        <li class="nav-item"><a href="reports.html"><i data-lucide="bar-chart-2"></i> Reports</a></li>
+        <li class="nav-item" style="margin-top: auto;"><a href="support.html"><i data-lucide="help-circle"></i> Help & Support</a></li>
+        <li class="nav-item"><a href="index.html"><i data-lucide="log-out"></i> Logout</a></li>
+      </ul>
+    </aside>
+    
+    <main class="main-content">
+      <div class="topbar">
+        <div>
+          <h1 class="page-title">Restocking Orders</h1>
+          <p style="color: var(--text-secondary);">Review, adjust, and approve AI-suggested reorders.</p>
+        </div>
+        <button class="btn btn-primary"><i data-lucide="check" style="display:inline; vertical-align:middle; width:18px; margin-right:4px;"></i> Approve All</button>
+      </div>
+      
+      <div class="card">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
+          <div>
+            <h2 style="font-size: 1.25rem;">Draft Order #0984-A</h2>
+            <p style="font-size: 0.875rem; color: var(--text-secondary);">Suggested Delivery: Tomorrow by 6:00 AM</p>
+          </div>
+          <div style="text-align: right;">
+            <p style="color: var(--text-secondary); font-size: 0.875rem;">Estimated Total</p>
+            <h2 style="font-size: 1.5rem; color: var(--primary-green);">$1,452.80</h2>
+          </div>
+        </div>
+
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Reason for Suggestion</th>
+              <th>Suggested Qty (<small>Units/Boxes</small>)</th>
+              <th>Adjust</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Slurpee® Syrup (Cherry)</td>
+              <td><span style="color: var(--primary-red);">Critical Low Stock</span></td>
+              <td>
+                <input type="number" value="10" style="width: 60px; padding: 0.25rem; background: transparent; border: 1px solid var(--border-color); color: white; border-radius: 4px; text-align: center;"> Boxes
+              </td>
+              <td><i data-lucide="edit-2" style="width: 16px; cursor: pointer;"></i></td>
+              <td><button class="btn btn-secondary" style="padding: 0.25rem 0.5rem; font-size: 0.75rem;"><i data-lucide="x" style="width:14px;"></i> Remove</button></td>
+            </tr>
+            <tr>
+              <td>7-Select Bottled Water 1L</td>
+              <td>Upcoming Weather Event</td>
+              <td>
+                <input type="number" value="150" style="width: 60px; padding: 0.25rem; background: transparent; border: 1px solid var(--border-color); color: white; border-radius: 4px; text-align: center;"> Units
+              </td>
+              <td><i data-lucide="edit-2" style="width: 16px; cursor: pointer;"></i></td>
+              <td><button class="btn btn-secondary" style="padding: 0.25rem 0.5rem; font-size: 0.75rem;"><i data-lucide="x" style="width:14px;"></i> Remove</button></td>
+            </tr>
+            <tr>
+              <td>Fresh Sandwiches (Turkey)</td>
+              <td>Daily Base Par Level</td>
+              <td>
+                <input type="number" value="25" style="width: 60px; padding: 0.25rem; background: transparent; border: 1px solid var(--border-color); color: white; border-radius: 4px; text-align: center;"> Units
+              </td>
+              <td><i data-lucide="edit-2" style="width: 16px; cursor: pointer;"></i></td>
+              <td><button class="btn btn-secondary" style="padding: 0.25rem 0.5rem; font-size: 0.75rem;"><i data-lucide="x" style="width:14px;"></i> Remove</button></td>
+            </tr>
+          </tbody>
+        </table>
+        
+        <div style="margin-top: 2rem; display: flex; justify-content: flex-end; gap: 1rem;">
+          <button class="btn btn-secondary">Save Draft</button>
+          <button class="btn btn-primary">Submit Order</button>
+        </div>
+      </div>
+      
+    </main>
+  </div>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

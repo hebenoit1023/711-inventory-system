@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - 7-Eleven Smart Inventory</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="login-container">
+    <div class="card login-card">
+      <div class="brand">
+        <div class="brand-dots">
+          <span class="dot-green"></span>
+          <span class="dot-red"></span>
+          <span class="dot-orange"></span>
+        </div>
+        7-Eleven Insights
+      </div>
+      <h2>Store Manager Portal</h2>
+      
+      <form action="dashboard.html" method="GET">
+        <div class="input-group" style="text-align: left;">
+          <label for="username">Username / Franchise ID</label>
+          <input type="text" id="username" placeholder="Enter your ID" required>
+        </div>
+        
+        <div class="input-group" style="text-align: left;">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="••••••••" required>
+        </div>
+        
+        <div style="text-align: right; margin-bottom: 1.5rem;">
+          <a href="#" style="font-size: 0.875rem;">Forgot Password?</a>
+        </div>
+        
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Sign In</button>
+      </form>
+    </div>
+  </div>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

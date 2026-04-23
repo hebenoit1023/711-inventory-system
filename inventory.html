@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventory - 7-Eleven Smart Inventory</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="app-container">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-dots">
+          <span class="dot-green"></span>
+          <span class="dot-red"></span>
+          <span class="dot-orange"></span>
+        </div>
+        7-Eleven Insights
+      </div>
+      
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="dashboard.html"><i data-lucide="layout-dashboard"></i> Dashboard</a></li>
+        <li class="nav-item"><a href="inventory.html" class="active"><i data-lucide="package"></i> Inventory</a></li>
+        <li class="nav-item"><a href="forecast.html"><i data-lucide="trending-up"></i> Demand Forecast</a></li>
+        <li class="nav-item"><a href="reorder.html"><i data-lucide="shopping-cart"></i> Restocking</a></li>
+        <li class="nav-item"><a href="reports.html"><i data-lucide="bar-chart-2"></i> Reports</a></li>
+        <li class="nav-item" style="margin-top: auto;"><a href="support.html"><i data-lucide="help-circle"></i> Help & Support</a></li>
+        <li class="nav-item"><a href="index.html"><i data-lucide="log-out"></i> Logout</a></li>
+      </ul>
+    </aside>
+    
+    <main class="main-content">
+      <div class="topbar">
+        <div>
+          <h1 class="page-title">Inventory Management</h1>
+          <p style="color: var(--text-secondary);">View and adjust stock levels across all categories.</p>
+        </div>
+        <button class="btn btn-primary"><i data-lucide="plus" style="display:inline; vertical-align:middle; width:18px; margin-right:4px;"></i> Add Item</button>
+      </div>
+      
+      <div class="card" style="margin-bottom: 2rem;">
+        <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem;">
+          <input type="text" placeholder="Search products..." style="flex: 1; padding: 0.75rem; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-dark); color: white;">
+          <select style="padding: 0.75rem; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-dark); color: white; width: 200px;">
+            <option>All Categories</option>
+            <option>Beverages</option>
+            <option>Snacks</option>
+            <option>Hot Foods</option>
+          </select>
+        </div>
+        
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>SKU</th>
+              <th>Product Name</th>
+              <th>Category</th>
+              <th>Stock</th>
+              <th>Min Threshold</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>B001</td>
+              <td>Coca-Cola 20oz</td>
+              <td>Beverages</td>
+              <td>145</td>
+              <td>50</td>
+              <td><span class="badge badge-success">Optimal</span></td>
+              <td><button class="btn btn-secondary" style="padding: 0.25rem 0.5rem; font-size: 0.75rem;">Edit</button></td>
+            </tr>
+            <tr>
+              <td>B012</td>
+              <td>Slurpee® Syrup (Cherry)</td>
+              <td>Beverages</td>
+              <td>1</td>
+              <td>4</td>
+              <td><span class="badge badge-danger">Critical</span></td>
+              <td><button class="btn btn-secondary" style="padding: 0.25rem 0.5rem; font-size: 0.75rem;">Edit</button></td>
+            </tr>
+            <tr>
+              <td>S045</td>
+              <td>Doritos Nacho Cheese</td>
+              <td>Snacks</td>
+              <td>35</td>
+              <td>30</td>
+              <td><span class="badge badge-warning">Low</span></td>
+              <td><button class="btn btn-secondary" style="padding: 0.25rem 0.5rem; font-size: 0.75rem;">Edit</button></td>
+            </tr>
+            <tr>
+              <td>H002</td>
+              <td>Big Bite® Hot Dogs</td>
+              <td>Hot Foods</td>
+              <td>12</td>
+              <td>20</td>
+              <td><span class="badge badge-warning">Low</span></td>
+              <td><button class="btn btn-secondary" style="padding: 0.25rem 0.5rem; font-size: 0.75rem;">Edit</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      
+    </main>
+  </div>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

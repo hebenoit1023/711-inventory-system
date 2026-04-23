@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - 7-Eleven Smart Inventory</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="app-container">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-dots">
+          <span class="dot-green"></span>
+          <span class="dot-red"></span>
+          <span class="dot-orange"></span>
+        </div>
+        7-Eleven Insights
+      </div>
+      
+      <ul class="nav-menu">
+        <li class="nav-item">
+          <a href="dashboard.html" class="active"><i data-lucide="layout-dashboard"></i> Dashboard</a>
+        </li>
+        <li class="nav-item">
+          <a href="inventory.html"><i data-lucide="package"></i> Inventory</a>
+        </li>
+        <li class="nav-item">
+          <a href="forecast.html"><i data-lucide="trending-up"></i> Demand Forecast</a>
+        </li>
+        <li class="nav-item">
+          <a href="reorder.html"><i data-lucide="shopping-cart"></i> Restocking</a>
+        </li>
+        <li class="nav-item">
+          <a href="reports.html"><i data-lucide="bar-chart-2"></i> Reports</a>
+        </li>
+        <li class="nav-item" style="margin-top: auto;">
+          <a href="support.html"><i data-lucide="help-circle"></i> Help & Support</a>
+        </li>
+        <li class="nav-item">
+          <a href="index.html"><i data-lucide="log-out"></i> Logout</a>
+        </li>
+      </ul>
+    </aside>
+    
+    <main class="main-content">
+      <div class="topbar">
+        <div>
+          <h1 class="page-title">Store Dashboard</h1>
+          <p style="color: var(--text-secondary);">Real-time summary of store #4092 performance.</p>
+        </div>
+        <div style="display: flex; gap: 1rem; align-items: center;">
+          <button class="btn btn-secondary" style="padding: 0.5rem; border-radius: 50%;"><i data-lucide="bell"></i></button>
+          <div style="width: 40px; height: 40px; background: var(--primary-green); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold;">
+            JD
+          </div>
+        </div>
+      </div>
+      
+      <div class="grid-3" style="margin-bottom: 2rem;">
+        <div class="card">
+          <h3 style="color: var(--text-secondary); font-size: 0.875rem; margin-bottom: 0.5rem;">Active Alerts</h3>
+          <div style="display: flex; align-items: end; gap: 0.5rem;">
+            <span style="font-size: 2rem; font-weight: 700; color: var(--primary-red);">12</span>
+            <span style="color: var(--text-secondary); margin-bottom: 0.5rem;">Low stock items</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3 style="color: var(--text-secondary); font-size: 0.875rem; margin-bottom: 0.5rem;">Today's Forecast</h3>
+          <div style="display: flex; align-items: end; gap: 0.5rem;">
+            <span style="font-size: 2rem; font-weight: 700; color: var(--primary-green);">High</span>
+            <span style="color: var(--text-secondary); margin-bottom: 0.5rem;">Sunny & Warm (82°F)</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3 style="color: var(--text-secondary); font-size: 0.875rem; margin-bottom: 0.5rem;">Pending Restocks</h3>
+          <div style="display: flex; align-items: end; gap: 0.5rem;">
+            <span style="font-size: 2rem; font-weight: 700; color: var(--primary-orange);">3</span>
+            <span style="color: var(--text-secondary); margin-bottom: 0.5rem;">Orders awaiting approval</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="card">
+        <h2 style="margin-bottom: 1.5rem; font-size: 1.25rem;">Critical Low Stock</h2>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Category</th>
+              <th>Current Stock</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Slurpee® Syrup (Cherry)</td>
+              <td>Beverages</td>
+              <td>1 Box</td>
+              <td><span class="badge badge-danger">Critical</span></td>
+              <td><a href="reorder.html" class="btn btn-primary" style="padding: 0.25rem 0.75rem; font-size: 0.75rem;">Reorder</a></td>
+            </tr>
+            <tr>
+              <td>Big Bite® Hot Dogs</td>
+              <td>Hot Foods</td>
+              <td>12 Units</td>
+              <td><span class="badge badge-warning">Low</span></td>
+              <td><a href="reorder.html" class="btn btn-primary" style="padding: 0.25rem 0.75rem; font-size: 0.75rem;">Reorder</a></td>
+            </tr>
+            <tr>
+              <td>7-Select Bottled Water 1L</td>
+              <td>Beverages</td>
+              <td>24 Bottles</td>
+              <td><span class="badge badge-warning">Low</span></td>
+              <td><a href="reorder.html" class="btn btn-primary" style="padding: 0.25rem 0.75rem; font-size: 0.75rem;">Reorder</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      
+    </main>
+  </div>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
